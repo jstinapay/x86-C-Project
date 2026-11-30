@@ -46,6 +46,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="src\daxpy.c" />
     <ClCompile Include="src\main.c" />
     <ClInclude Include="include\daxpy.h" />
     <CustomBuild Include="asm\daxpy.asm">
