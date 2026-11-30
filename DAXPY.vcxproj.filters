@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{0BA8BB31-7F0E-4C9E-B5C4-A296A3A03DF2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="asm">
+      <UniqueIdentifier>{3FE5E252-0766-451F-988A-C29D27DD2947}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{7073F759-E9DC-4D36-9B6A-0019B17B7543}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClInclude Include="include\daxpy.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <CustomBuild Include="asm\daxpy.asm">
+      <Filter>asm</Filter>
+    </CustomBuild>
+  </ItemGroup>
+</Project>
