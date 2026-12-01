@@ -1,0 +1,5 @@
+Assembling asm\daxpy.asm with NASM
+  daxpy.c
+  main.c
+  Generating Code...
+  DAXPY.vcxproj -> bin\x64\Release\DAXPY.exe
