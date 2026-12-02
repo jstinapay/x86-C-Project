@@ -1,3 +1,5 @@
+Justin Miguel Custodio
+Hadjj Garcia
 # DAXPY in C and x86-64
 
 The two kernels compute `Z[i] = A * X[i] + Y[i]` over double-precision vectors. The C driver calls both kernels with the same inputs and prints the first ten results and a full-vector correctness check for each.
