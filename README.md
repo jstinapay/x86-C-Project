@@ -41,3 +41,21 @@ Both kernels passed all checks in both build configurations. The run logs show t
 
 - Debug [run log](evidence/debug.txt) and [build log](evidence/build-debug.txt)
 - Release [run log](evidence/release.txt) and [build log](evidence/build-release.txt)
+
+## Screenshots
+
+The screenshots below are from a separate representative run; the results table comes from the linked run logs.
+
+### Debug
+
+![Debug build](evidence/debug-build.png)
+![Debug output](evidence/debug-output.png)
+
+### Release
+
+![Release build](evidence/release-build.png)
+![Release output](evidence/release-output.png)
+
+## Video
+
+[DAXPY demo video](https://drive.google.com/file/d/1jIbpIc1WHmuV6Ycmbymh_GgeMZwD00aM/view?usp=sharing)
